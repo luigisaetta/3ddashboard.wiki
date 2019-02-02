@@ -1,1 +1,1 @@
-Welcome to the 3ddashboard wiki!
+Welcome to the 3D Dashboard wiki!
